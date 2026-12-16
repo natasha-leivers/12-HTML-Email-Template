@@ -77,3 +77,14 @@
      font-size: max(16px, 1rem);
      padding: 2rem;
  }
+
+ .image-container {
+     position: relative;
+ }
+
+ .overlay {
+     position: absolute;
+     top: 40%;
+     padding: 1rem;
+     color: antiquewhite;
+ }
