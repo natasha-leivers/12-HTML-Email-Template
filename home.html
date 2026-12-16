@@ -9,27 +9,100 @@
   <meta name="x-apple-disable-message-reformatting" content="true">
   <meta name="color-scheme" content="light dark">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <link rel="stylesheet" href="styles.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      color-scheme: light dark;
+    }
+
+    h1 {
+      margin: .67em 0;
+      font-size: 2em
+    }
+
+    h2 {
+      margin: .83em 0;
+      font-size: 1.5em
+    }
+
+    h3 {
+      margin: 1em 0;
+      font-size: 1.17em
+    }
+
+    h4 {
+      margin: 1.33em 0;
+      font-size: 1em
+    }
+
+    h5 {
+      margin: 1.67em 0;
+      font-size: .83em
+    }
+
+    h6 {
+      margin: 2.33em 0;
+      font-size: .67em
+    }
+
+    p {
+      margin: 1em 0;
+    }
+
+    table {
+      border-spacing: 0.3em;
+    }
+
+    img {
+      border: 0;
+      width: 100%;
+    }
+
+    button {
+      padding: 0.5rem;
+    }
+  </style>
 </head>
 
 <body class="body" xml:lang="en">
 
-  <div class="wrapper" role="article" aria-roledescription="email" aria-label="email subject line" lang="en" dir="ltr">
+  <div class="wrapper" role="article" aria-roledescription="email" aria-label="email subject line" lang="en" dir="ltr" style="
+    width: 100%;
+     table-layout: fixed;
+     background-color: #dad4cb;
+     padding-bottom: 60px;
+     font-size: max(16px, 1rem)">
     <!-- email content in here -->
 
-    <table class="main">
+    <table style="
+    margin: 0 auto;
+     width: 100%;
+     max-width: 37.5em;
+     background-color: #fcf9f5;
+     box-shadow: 0 0 25px rgba(0, 0, 0, .15);
+     color: #44413d;
+     text-align: center;
+     font-family: Arial, Helvetica, sans-serif;
+     font-size: max(16px, 1rem);
+     padding: 2rem;">
       <tr> <!--main header-->
         <td>
-          <div class="image-container">
-            <img src="images/header-image.jpg" alt="header-image"><!--bg image-->
-            <div class="overlay">
+          <div class="image-container" style="position: relative; height: 400px; overflow: hidden;">
+            <img src="images/header-image.jpg" alt="header-image" style="top: 500px; object-fit: cover;"><!--bg header image-->
+            <div style="position: absolute;
+            top: 30%;
+            padding: 1rem;
+            color: antiquewhite;">
               <a href="#"><img src="images" alt="Logo"></a>
               <h1>Examples of service or products</h1>
               <h2>Take a look at our awesome products</h2>
               <button>Read more button</button>
             </div>
           </div>
-
         </td>
       </tr>
 
@@ -68,7 +141,7 @@
                 <button>Read more button</button>
               </td>
               <td>
-                <img src="images/image2.jpg" alt="image">
+                <img src="images/image2.jpg" alt="image" style="height: 200px; object-fit: cover;">
               </td>
             </tr>
           </table>
@@ -83,7 +156,7 @@
                 <img href="#" alt="logo">
               </td>
               <td style="width: 80%;">
-                <table>
+                <table width="100%">
                   <tr>
                     <td>
                       <h3>Company name</h3>
@@ -96,7 +169,7 @@
                     </td>
                   </tr>
                 </table>
-                <table>
+                <table width="100%">
                   <tr>
                     <td>
                       <p>messages</p>
